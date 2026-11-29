@@ -17,23 +17,29 @@ body {
 
 header {
     background-color: #88B14B;
-    padding: 24px 48px;
+    padding: 48px 48px;
 }
 
 /* FOOTER */
 footer {
     background-color: #393939;
+    color: #FFFFFF;
 }
 footer h2,
-footer a {
+footer a,
+footer ul {
+    padding-left: 0px;
     text-decoration: none;
     color: #FFFFFF;
+    white-space: nowrap;
+    list-style: none;
 }
-footer ul {
-    color: #FFFFFF;
-    font-family: "Imprima", sans-serif;
-    font-size: 20px;
-    font-weight: "Regular";
+footer li {
+    margin-bottom: 8px;
+}
+footer p {
+    padding: 24px 24px;
+    margin: 24px;
 }
 
 /* FONTS */
@@ -41,7 +47,8 @@ h1 {
     font-size: 64px;
     line-height: 100%;
     font-weight: 700;
-    color: #88B14B
+    color: #88B14B;
+    padding:24px 0px;
 }
 
 h2 {
@@ -83,25 +90,31 @@ p {
     font-family: "Imprima", sans-serif;
     font-size: 16px;
 }
-.hero {
-    position: relative;
-    min-height: 700px;
-    overflow: hidden;
+.logo {
+    width: 318px;
+    height: auto;
 }
 
-.hero-icon {
+.hero {
+    position: relative;
+    min-height: 520px;
+    overflow: hidden;
+    margin-top: 48px;
+}
+
+.hero-img {
     position: absolute;
     inset: 0;
     width: 100%;
+    height: 520px;
     object-fit: cover;
     z-index: 1;
 }
 
 .hero-text {
-    position: absolute;
+    position: relative;
     left: 48px;
-    top: 50%;
-    transform: translateY(-50%);
+    transform: translateY(20%);
     z-index: 2;
     font-family: "Geom", sans-serif;
     font-size: 128px;
@@ -115,17 +128,18 @@ p {
 }
 
 /* NAVIGATION */
-nav,
-li {
+nav {
+    padding:24px 24px;
+}
+
+nav li {
     list-style: none;
-    padding-left: 0;
 }
 
 /* this is targeting the list items in navigation*/
 nav ul {
     display: flex;
-    justify-content: center;
-    gap: 16px;
+    white-space: nowrap;
 }
 
 .nav-link {
@@ -144,19 +158,54 @@ nav ul {
     color: #FFFFFF;
     white-space: nowrap;
 }
+.green-button:hover {
+    background-color: #BEEA7C;
+}
 .hours {
     background-color: #BEEA7C;
 }
 .hours h2 {
-    color: #596149
+    color: #596149;
+    padding: 24px 24px;
+    margin-block-end:0px;
 }
-.hourslist, ul {
-    list-style: none;
-    padding-left: 0;
+.hours-list {
+    margin: 0px 24px;
+}
+.hours-list{
+    padding: 0px 24px;
+}
+
+.hours-list li {
+    gap: 24px;
+    margin-bottom: 16px;
     font-weight: 700;
     font-family: "Geom", sans-serif;
     font-size: 24px;
     color: #596149;
+    list-style: none;
+}
+
+.rates-h{
+    margin-bottom: 24px;
+}
+.rates-list {
+    padding-left: 24px;
+}
+
+.rates-list li {
+    margin-bottom: 16px;
+    list-style: none;
+    font-weight: 500;
+    font-family: "Geom", sans-serif;
+    font-size: 36px;
+    color: #393939;
+    white-space: nowrap;
+}
+
+.list-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
 /* QUOTES */
@@ -168,6 +217,7 @@ nav ul {
     font-size: 24px;
     color: #393939;
     text-align: center;
+    padding: 48px 0px 0px 24px;
 }
 .quote-author {
     font-family: "Geom", sans-serif;
@@ -175,4 +225,5 @@ nav ul {
     font-weight: 700;
     color: #393939;
     text-align: center;
+    padding : 24px 24px;
 }
