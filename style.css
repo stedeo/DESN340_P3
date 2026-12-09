@@ -25,6 +25,7 @@ footer {
     background-color: #393939;
     color: #FFFFFF;
 }
+
 footer h2,
 footer a,
 footer ul {
@@ -34,9 +35,11 @@ footer ul {
     white-space: nowrap;
     list-style: none;
 }
+
 footer li {
     margin-bottom: 8px;
 }
+
 footer p {
     padding: 24px 24px;
     margin: 24px;
@@ -48,7 +51,7 @@ h1 {
     line-height: 100%;
     font-weight: 700;
     color: #88B14B;
-    padding:24px 0px;
+    padding: 24px 0px;
 }
 
 h2 {
@@ -90,6 +93,7 @@ p {
     font-family: "Imprima", sans-serif;
     font-size: 16px;
 }
+
 .logo {
     width: 318px;
     height: auto;
@@ -127,9 +131,78 @@ p {
     paint-order: stroke fill;
 }
 
+.promo-image {
+    width: 100%;
+    height: auto;
+}
+
+.shop-item {
+    width: 100%;
+    min-height: 300px;
+    padding: 48px 48px;
+    background-color: #BEEA7C;
+    border-radius: 20px;
+    margin-bottom: 38px;
+}
+
+.shop-item h4,
+.shop-item h5,
+.shop-item p {
+    color: #596149;
+    margin: 0px 0px 12px 0px;
+    font-weight: 500;
+}
+
+.shop-image {
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin-left: auto;
+    object-fit: cover;
+}
+
+.cart-button {
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 700;
+    background-color: #88B14B;
+    padding: 12px 12px;
+    color: #FFFFFF;
+}
+.cart-button:hover {
+    background-color: #71933e;
+}
+.quantity-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.quantity-button {
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 700;
+    background-color: #FFFFFF;
+    padding: 12px 24px;
+    color: #596149;
+}
+.quantity-button:hover {
+    background-color: #71933e;
+}
+
+.quantity-input {
+    width: 50px;
+    height: 60px;
+    font-size: 24px;
+    text-align: center;
+    border: 1px solid #596149;
+    border-radius: 4px;
+}
+
 /* NAVIGATION */
 nav {
-    padding:24px 24px;
+    padding: 24px 24px;
 }
 
 nav li {
@@ -158,21 +231,26 @@ nav ul {
     color: #FFFFFF;
     white-space: nowrap;
 }
+
 .green-button:hover {
     background-color: #BEEA7C;
 }
+
 .hours {
     background-color: #BEEA7C;
 }
+
 .hours h2 {
     color: #596149;
     padding: 24px 24px;
-    margin-block-end:0px;
+    margin-block-end: 0px;
 }
+
 .hours-list {
     margin: 0px 24px;
 }
-.hours-list{
+
+.hours-list {
     padding: 0px 24px;
 }
 
@@ -186,9 +264,10 @@ nav ul {
     list-style: none;
 }
 
-.rates-h{
+.rates-h {
     margin-bottom: 24px;
 }
+
 .rates-list {
     padding-left: 24px;
 }
@@ -212,6 +291,7 @@ nav ul {
 .quote {
     background-color: #BEEA7C;
 }
+
 .quote-body {
     font-family: "Imprima", sans-serif;
     font-size: 24px;
@@ -219,11 +299,12 @@ nav ul {
     text-align: center;
     padding: 48px 0px 0px 24px;
 }
+
 .quote-author {
     font-family: "Geom", sans-serif;
     font-size: 24px;
     font-weight: 700;
     color: #393939;
     text-align: center;
-    padding : 24px 24px;
+    padding: 24px 24px;
 }
