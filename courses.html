@@ -26,82 +26,608 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Imprima&display=swap"
+        rel="stylesheet">
 
 </head>
 
 <body>
-    <div>
-        <nav>
-            <ul>
-                <li>Home</li>
-                <li>Get Started</li>
-                <li>Shop</li>
-                <li>Courses</li>
-                <li>Group Bookings</li>
-                <li>Rates & Memberships</li>
-                <li>News</li>
-            </ul>
-        </nav>
-    </div>
-    <div>
-        <h1>Rock Climbing Courses</h1>
-    </div>
-    <div>
-        <h2>Adult Rock Climbing Courses</h2>
-    </div>
-    <div>
-        <h2>10+ Years Old Rock Climbing Courses</h2>
-    </div>
-    <div>
-        <h2>10+ Years Advanced Rock Climbing Courses</h2>
-    </div>
-    <div>
-        <h2>14-17 Years Old Rock Climbing Courses</h2>
-    </div>
-    <div>
-        <h2>5-9 Years Old Rock Climbing Courses</h2>
-    </div>
-    
+    <header>
+        <!-- LOGO -->
+        <div class="row row-justify-center row-align-center">
+            <div class="col col-lg-3">
+                <a href="index.html"><img class="logo" src="images/vi-logo.png" alt="Vertically Inclined Logo"></a>
+            </div>
+            <div class="col col-lg-9">
+                <nav>
+                    <ul class="row-justify-between">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link">Get Started</a></li>
+                        <li><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li><a href="courses.html" class="nav-link">Courses</a></li>
+                        <li><a href="#" class="nav-link">Groups</a></li>
+                        <li><a href="rates.html" class="nav-link">Rates</a></li>
+                        <li><a href="#" class="nav-link">News</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h1 class="text-center">Rock Climbing Courses</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adult Rock Climbing Courses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h2 class="text-center">Adult Rock Climbing Courses</h2>
+                </div>
+            </div>
+
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Introductory Climbing Course</h4>
+                    <h5>$65.00</h5>
+                    <p>This program is designed to get you on the wall and climbing!  We’ll cover the basics of managing
+                        the ropes and then provide lots of coaching and technique tips as you climb.  This is the
+                        perfect option for people looking to experience what climbing’s all about.
+                        Three-hour sessions include all required equipment and a discount return card.
+                        Runs on selected Thursday evenings and Saturday mornings.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item3.png" alt="A woman in a climbing harness">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Getting Into It Climbing Fundamentals Course</h4>
+                    <h5>$65.00</h5>
+                    <p>The Getting Into It is your introduction to the exciting sport of indoor climbing. The course
+                        introduces new climbers to the facility and teaches the skills involved in the Top Rope systems
+                        including belaying (controlling the rope at the bottom for the climber), the figure eight follow
+                        through knot (used to secure the climber while they climb) and all the appropriate safety
+                        checks.
+                        This is a certification preparation course that teaches the skills to complete a Belay Check at
+                        Vertically Inclined.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item4.png" alt="A closeup of a climbing belay device">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>ASPIRE Adult Semester Program</h4>
+                    <h5>$398.00</h5>
+                    <p>Want to learn as much as possible about indoor climbing in a fun and challenging environment?
+                        Come ASPIRE to climbing success with us! The ASPIRE semester program takes participants from
+                        novice to experienced climbers in 10 weeks. Participants in this course gain a solid grounding
+                        in the essentials of rope handling, an extensive repertoire of climbing movement techniques, and
+                        the skills and confidence to lead climb and lead belay. Our knowledgeable instructors ensure
+                        that all learning takes place in a controlled environment for optimum information transfer and
+                        allowing your skill level to improve dramatically!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item8.png"
+                        alt="An instructor teaching a group how to climb">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Chicks & Stones: Women’s ASPIRE</h4>
+                    <h5>Out of Stock</h5>
+                    <p>Want to learn about indoor climbing in a fun, comfortable and challenging environment with a
+                        group of like-minded women? Come ASPIRE to climbing success with Chicks & Stones!
+                        This Chicks & Stones ASPIRE semester program takes women (female or female-identifying)
+                        climbers from novice to experienced climbers in 10 weeks! You will gain a solid grounding in
+                        the essentials of rope handling, an extensive repertoire of climbing movement techniques,
+                        and the skills and confidence to lead climb and lead belay. Our knowledgeable female
+                        instructors will ensure that all learning takes place in a comfortable and controlled
+                        environment for optimum information transfer and to allow your skill level to improve
+                        dramatically!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button" disabled>-</button>
+                                <input class="quantity-input" type="text" value="0" readonly disabled>
+                                <button class="quantity-button" disabled>+</button>
+                            </div>
+                            <button class="cart-button" disabled>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item9.png" alt="A woman climbing a bouldering wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Tadpoles & Bullfrogs (5-9 yr old & adult)</h4>
+                    <h5>$540.00</h5>
+                    <p>The Tadpoles & Bullfrogs Semester Program provides an opportunity over 10 weeks for kids ages 5 –
+                        9 years and their parents to explore the vertical world of climbing together! Both participants
+                        learn new and exciting skills through instruction, games and activities. Adults cover all of the
+                        content of our Getting Into It introductory course and spend time climbing with each other and
+                        with their kids. Now is your chance to experience a sport that is ideal for adults as well as
+                        for kids of all ages!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item10.png"
+                        alt="A woman watching a child climb a bouldering wall">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 10+ Years Old Rock Climbing Courses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h2 class="text-center">10+ Years Old Rock Climbing Courses</h2>
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Treefrogger Winter Break Camp (3 days)</h4>
+                    <h5>$245.00</h5>
+                    <p>This is the classic VIRG Camp program. Three fun filled days (8:45am-4:15pm) of excitement and
+                        learning about movement, belaying and new climbing skills at Edmonton’s Climbing Habitat!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item11.png" alt="A child bouldering on a climbing wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Treefrogs</h4>
+                    <h5>$329.00</h5>
+                    <p>The Treefrog Semester Program is a 10-week course designed to get kids introduced to the sport of
+                        indoor rock climbing. The course focuses on three main areas; fun, safety and learning. Your
+                        child will learn the basics of rope management (belaying) and tying a climbing knot along with
+                        all the climbing safety checks. Each week consists of 2 hours during which time there will be
+                        lots of climbing and some climbing related games and activities.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item12.png"
+                        alt="A child hanging upside down on a climbing wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>PD Day Climbing Programs</h4>
+                    <h5>$89.00</h5>
+                    <p>No Class? No Problem!<br>
+                        Come for some Higher Learning at Vertically Inclined.<br>
+                        These one-day programs give participants an in-depth introduction to indoor climbing including
+                        basic technique and rope work instruction plus games and tons of climbing! For climbers who have
+                        experience in the Gym, they will be able to challenge themselves by climbing routes and getting
+                        feedback on their techniques.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item13.png"
+                        alt="A child hanging from a climbing wall making a heart shape with their hands">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Treefrogs 2</h4>
+                    <h5>$329.00</h5>
+                    <p>Treefrogs II is a 10-week program for 10-13 year olds who have completed Treefrogs and who want
+                        to continue climbing and improving their skills. This program teaches the skills involved in
+                        Lead Climbing and continues to help participants improve their climbing and confidence.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item14.png" alt="A child hanging from a boulder wall">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 10+ Years Advanced Rock Climbing Courses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h2 class="text-center">10+ Years Advanced Rock Climbing Courses</h2>
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Climbing Club</h4>
+                    <h5>$395.00</h5>
+                    <p>The Climbing Club is a 10-week-program designed to get kids going further in the sport of indoor
+                        rock climbing. The pre-requisite for this course is one of Treefrogs Level I, Treefrogs Level II
+                        or the Getting Into It Course (for participants 14 yrs and up). Building on the skills learned
+                        in those programs, participants will learn the principles and skills involved in the most
+                        advanced type of climbing we have at VIRG, Lead Climbing. The second focus of this program is
+                        improving climbing technique through instruction by, and practice under the watchful eyes of our
+                        expert instructors. And thirdly, the Climbing Club gives youth an opportunity to stay active
+                        both physically and mentally through lots of on-the-wall climbing time.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item15.png" alt="A childing hanging form a boulder wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Junior Team WINTER Semester 2026</h4>
+                    <h5>$325.00</h5>
+                    <p>The Junior Team is for climbers who want to train more regularly and push their climbing skills
+                        to new levels. Instructors guide participants to learn new technical & physical training skills
+                        to improve their overall climbing and to prepare for potential climbing competitions.
+                        Prerequisite: must have the climbing and belaying skills for Top Rope and Lead. (Check out our
+                        New CLYP Youth Program or CLYP Youth Program (Summer) as an option to learn these skills)
+                        This semester offers a 11-Week Program on Sunday mornings, Tuesday and Thursday evenings for
+                        participants aged 10 to 19.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item16.png" alt="A childing hanging form a boulder wall">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14-17 Years Old Rock Climbing Courses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h2 class="text-center">14-17 Years Old Rock Climbing Courses</h2>
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>CLYP Youth Program</h4>
+                    <h5>$398.00/h5>
+                        <p>Want to learn about indoor climbing in a fun and challenging environment specifically for
+                            youth climbers? Come CLYP your way to climbing success with us!<br>
+                            Based on the popular ASPIRE Adult Program, CLYP (Climb & Learn Youth Program) takes 14-17
+                            year old participants from novice to experienced climbers in 10 weeks.<br>
+                            Participants gain a solid grounding in the essentials of rope handling, an extensive
+                            repertoire of climbing movement techniques, and the skills and confidence to lead climb and
+                            lead belay. Our knowledgeable instructors ensure that all learning takes place in a
+                            controlled environment for optimum information transfer and allowing your skill level to
+                            improve dramatically!</p>
+                        <div class="row">
+                            <div class="quantity-container">
+                                <div>
+                                    <button class="quantity-button">-</button>
+                                    <input class="quantity-input" type="text" value="0" readonly>
+                                    <button class="quantity-button">+</button>
+                                </div>
+                                <button class="cart-button">Add to Cart</button>
+                            </div>
+                        </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item17.png"
+                        alt="A teenager hanging from a bouldering wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Junior Team WINTER Semester 2026</h4>
+                    <h5>$325.00</h5>
+                    <p>The Junior Team is for climbers who want to train more regularly and push their climbing skills
+                        to new levels. Instructors guide participants to learn new technical & physical training skills
+                        to improve their overall climbing and to prepare for potential climbing competitions.
+                        Prerequisite: must have the climbing and belaying skills for Top Rope and Lead. (Check out our
+                        New CLYP Youth Program or CLYP Youth Program (Summer) as an option to learn these skills)
+                        This semester offers a 11-Week Program on Sunday mornings, Tuesday and Thursday evenings for
+                        participants aged 10 to 19.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item16.png" alt="A childing hanging form a boulder wall">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5-9 Years Old Rock Climbing Courses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-12">
+                    <h2 class="text-center">5-9 Years Old Rock Climbing Courses</h2>
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>PD Day Climbing Programs</h4>
+                    <h5>$89.00</h5>
+                    <p>No Class? No Problem!<br>
+                        Come for some Higher Learning at Vertically Inclined.<br>
+                        These one-day programs give participants an in-depth introduction to indoor climbing including
+                        basic technique and rope work instruction plus games and tons of climbing! For climbers who have
+                        experience in the Gym, they will be able to challenge themselves by climbing routes and getting
+                        feedback on their techniques.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item13.png"
+                        alt="A child hanging from a climbing wall making a heart shape with their hands">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Jr Treefrogger Winter Break Camp (3 days)</h4>
+                    <h5>$245.00</h5>
+                    <p>Vertically Inclined is offering a fun-filled Winter Break Camp for kids 5 to 9 years of age.
+                        These 3 sessions (9am-4pm) will see your young ones climbing, learning knots, playing games and
+                        more. Our instructors do all the managing of the ropes while your kids climb, climb, climb and
+                        have a whole lot of fun!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item18.png" alt="A child climbing a bouldering wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Tadpoles & Bullfrogs (5-9 yr old & adult)</h4>
+                    <h5>$540.00</h5>
+                    <p>The Tadpoles & Bullfrogs Semester Program provides an opportunity over 10 weeks for kids ages 5 –
+                        9 years and their parents to explore the vertical world of climbing together! Both participants
+                        learn new and exciting skills through instruction, games and activities. Adults cover all of the
+                        content of our Getting Into It introductory course and spend time climbing with each other and
+                        with their kids. Now is your chance to experience a sport that is ideal for adults as well as
+                        for kids of all ages!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item10.png"
+                        alt="A woman watching a child climb a bouldering wall">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Tadpoles</h4>
+                    <h5>$329.00</h5>
+                    <p>The Tadpole Semester Program is a 10-week course, which gets your young ones involved in climbing
+                        in a controlled environment. They’re probably climbing your bookcases, curtains and trees as it
+                        is, so why not let them explore their natural abilities with one of Vertically Inclined Rock
+                        Gym’s expert instructors? The Tadpole course runs 1.5 hours every week during which time the
+                        Tadpoles learn the basics about climbing equipment, how to tie a climbing knot and all the
+                        climbing safety checks. Also, there will be climbing related games and activities – but the
+                        majority of the time will be dedicated to climbing all over the walls!</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item19.png"
+                        alt="A child watching a climbing wall from the ground">
+                </div>
+            </div>
+            <div class="row shop-item">
+                <div class="col col-lg-9">
+                    <h4>Tadpoles Training Team</h4>
+                    <h5>$375.00</h5>
+                    <p>The Tadpoles Training Team is a 10-week program for climbers who want to train and push their
+                        climbing skills to new levels. Instructors guide participants to learn new technical & physical
+                        training skills in order to improve their overall climbing.</p>
+                    <div class="row">
+                        <div class="quantity-container">
+                            <div>
+                                <button class="quantity-button">-</button>
+                                <input class="quantity-input" type="text" value="0" readonly>
+                                <button class="quantity-button">+</button>
+                            </div>
+                            <button class="cart-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3">
+                    <img class="shop-image" src="images/shop-item20.png"
+                        alt="A child watching a climbing wall from the ground">
+                </div>
+            </div>
+
+        </div>
+    </section>
 
 </body>
 
 <footer>
-    <div>
-        <h2>Contact</h2>
-        <ul>
-            <li>8523 Argyll Road</li>
-            <li>Edmonton, Alberta</li>
-            <li>T6C 4B2</li>
-            <li>Tel: 780-496-9390</li>
-            <li>E-Mail: climbing@verticallyinclined.com</li>
-            <li>View Map ></li>
-        </ul>
+    <div class="container">
+        <div class="row row-align-start">
+            <div class="col col-lg-4">
+                <h2>Contact</h2>
+                <ul>
+                    <li>8523 Argyll Road</li>
+                    <li>Edmonton, Alberta</li>
+                    <li>T6C 4B2</li>
+                    <li>Tel: 780-496-9390</li>
+                    <li>E-Mail: climbing@verticallyinclined.com</li>
+                    <li>View Map ></li>
+                </ul>
+            </div>
+            <div class="col col-lg-4">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="#">Climbing Adventure</a></li>
+                    <li><a href="#">Indoor Climbing & Bouldering</a></li>
+                    <li><a href="#">Group Bookings for Parties & Team Events</a></li>
+                    <li><a href="#">Courses for Kids & Adults</a></li>
+                    <li><a href="#">Rates & Membership</a></li>
+                </ul>
+            </div>
+            <div class="col col-lg-2">
+                <h2>Our Site</h2>
+                <ul>
+                    <li><a href="#">Waiver</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Cart</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col col-lg-2">
+                <h2>Search</h2>
+                <div class=search>
+                    <input type="text" placeholder="Search..">
+                </div>
+            </div>
+        </div>
     </div>
     <div>
-        <h2>Explore</h2>
-        <ul>
-            <li>Climbing Adventure</li>
-            <li>Indoor Climbing & Bouldering</li>
-            <li>Group Bookings for Parties & Team Events</li>
-            <li>Courses for Kids & Adults</li>
-            <li>Rates & Membership</li>
-        </ul>
-    </div>
-    <div>
-        <h2>Our Site</h2>
-        <ul>
-            <li>Waiver</li>
-            <li>Contact Us</li>
-            <li>My Account</li>
-            <li>Store</li>
-            <li>Cart</li>
-            <li>Blog</li>
-        </ul>
-    </div>
-    <div>
-        <h2>Search</h2>
-    </div>
+        <p>© Copyright 2026 Vertically Inclined Rock Gym. All Rights Reserved</p>
 </footer>
 
 </html>

@@ -26,91 +26,229 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Imprima&display=swap"
+        rel="stylesheet">
 
 </head>
 
 <body>
-    <div>
-        <nav>
-            <ul>
-                <li>Home</li>
-                <li>Get Started</li>
-                <li>Shop</li>
-                <li>Courses</li>
-                <li>Group Bookings</li>
-                <li>Rates & Memberships</li>
-                <li>News</li>
-            </ul>
-        </nav>
-    </div>
-    <div>
-        <h1>Pass Rates in Edmonton</h1>
-    </div>
-    <div>
-        <h3>Day Passes</h3>
-    </div>
-    <ul>
-        <li>Adult Day Pass*            $23</li>
-        <li>Adult Day Pass with Gear    $33</li>
-        <li>Adult Boulder Pass        $19.50</li>
-        <li>Adult Boulder Pass with Gear        $26</li>
-        <li>Student Day Pass*        $21</li>
-        <li>Student Day Pass with Gear*        $30</li>
-        <li>Student Boulder Pass        $17.50</li>
-        <li>Student Boulder Pass with Gear        $24</li>
-        <li>Kids Day Pass        $16.50</li>
-        <li>Kids Day Pass with Gear        $24</li>
-        <li>Kids Bouldering Pass        $15</li>
-        <li>Rope Gear Rental        $10</li>
-        <li>Boulder Gear Rental        $7</li>
-        <li>Shoe Rental        $7</li>
-        <li>Harness Rental        $4</li>
-        <li>Belay Device Rental        $3</li>
-        <li>Chalk Bag Rental        $3</li>
-        <li>GriGri Rental        $3</li>
-        <li>Belay Check        $5</li>
-        <li>Lead Check        $5</li>
-        <li>Belay + Lead Check        $9</li>
-    </ul>
-
+    <header>
+        <!-- LOGO -->
+        <div class="row row-justify-center row-align-center">
+            <div class="col col-lg-3">
+                <a href="index.html"><img class="logo" src="images/vi-logo.png" alt="Vertically Inclined Logo"></a>
+            </div>
+            <div class="col col-lg-9">
+                <nav>
+                    <ul class="row-justify-between">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link">Get Started</a></li>
+                        <li><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li><a href="courses.html" class="nav-link">Courses</a></li>
+                        <li><a href="#" class="nav-link">Groups</a></li>
+                        <li><a href="rates.html" class="nav-link">Rates</a></li>
+                        <li><a href="#" class="nav-link">News</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- Passes Section-->
+    <section class="section-padding">
+        <div class="text-center">
+            <h1 class="text-center">Pass Rates in Edmonton</h1>
+        </div>
+        <div class="container">
+            <div class="row row-justify-center">
+                <div class="col col-lg-4 col-md-6 col-sm-12 pass-container">
+                    <div>
+                        <h3 class="text-center">Day Passes</h3>
+                    </div>
+                    <ul>
+                        <li>Adult Day Pass* <span class="pass-price">$23</span></li>
+                        <li>Adult Day Pass with Gear <span class="pass-price">$33</span></li>
+                        <li>Adult Boulder Pass <span class="pass-price">$19.50</span></li>
+                        <li>Adult Boulder Pass with Gear <span class="pass-price">$26</span></li>
+                        <li>Student Day Pass* <span class="pass-price">$21</span></li>
+                        <li>Student Day Pass with Gear* <span class="pass-price">$30</span></li>
+                        <li>Student Boulder Pass <span class="pass-price">$17.50</span></li>
+                        <li>Student Boulder Pass with Gear <span class="pass-price">$24</span></li>
+                        <li>Kids Day Pass <span class="pass-price">$16.50</span></li>
+                        <li>Kids Day Pass with Gear <span class="pass-price">$24</span></li>
+                        <li>Kids Bouldering Pass <span class="pass-price">$15</span></li>
+                        <li>Rope Gear Rental <span class="pass-price">$10</span></li>
+                        <li>Boulder Gear Rental <span class="pass-price">$7</span></li>
+                        <li>Shoe Rental <span class="pass-price">$7</span></li>
+                        <li>Harness Rental <span class="pass-price">$4</span></li>
+                        <li>Belay Device Rental <span class="pass-price">$3</span></li>
+                        <li>Chalk Bag Rental <span class="pass-price">$3</span></li>
+                        <li>GriGri Rental <span class="pass-price">$3</span></li>
+                        <li>Belay Check <span class="pass-price">$5</span></li>
+                        <li>Lead Check <span class="pass-price">$5</span></li>
+                        <li>Belay + Lead Check <span class="pass-price">$9</span></li>
+                    </ul>
+                </div>
+                <div class="col col-lg-4 col-md-6 col-sm-12 pass-container">
+                    <div>
+                        <h3 class="text-center">Punch Passes</h3>
+                    </div>
+                    <ul>
+                        <li>5 Punch Pass* <span class="pass-price">$97</span></li>
+                        <li>5 Punch Pass with Gear* <span class="pass-price">$144</span></li>
+                        <li>5 Punch Boulder Pass <span class="pass-price">$80</span></li>
+                        <li>5 Punch Boulder Pass with Gear <span class="pass-price">$110</span></li>
+                        <li>Student 5 Punch Pass* <span class="pass-price">$88</span></li>
+                        <li>Student 5 Punch Pass with Gear <span class="pass-price">$130</span></li>
+                        <li>Student 5 Punch Boulder Pass <span class="pass-price">$71</span></li>
+                        <li>Student 5 Punch Boulder Pass with Gear <span class="pass-price">$97</span></li>
+                        <li>Kids 5 Punch Pass <span class="pass-price">$73</span></li>
+                        <li>Kids 5 Punch Pass with Gear <span class="pass-price">$99</span></li>
+                        <li>Kids 5 Punch Bouldering Pass <span class="pass-price">$63</span></li>
+                        <li>Kids 5 Punch Bouldering Pass with Gear <span class="pass-price">$85</span></li>
+                        <li>10 Punch Pass* <span class="pass-price">$184</span></li>
+                        <li>10 Punch Pass with Gear* <span class="pass-price">$265</span></li>
+                        <li>10 Punch Bouldering Pass <span class="pass-price">$156</span></li>
+                        <li>10 Punch Bouldering Pass with Gear <span class="pass-price">$208</span></li>
+                        <li>Student 10 Punch Pass* <span class="pass-price">$168</span></li>
+                        <li>Student 10 Punch Pass with Gear* <span class="pass-price">$240</span></li>
+                        <li>Student 10 Punch Bouldering Pass <span class="pass-price">$140</span></li>
+                        <li>Student 10 Punch Bouldering Pass with Gear <span class="pass-price">$192</span></li>
+                        <li>Kids 10 Punch Pass <span class="pass-price">$140</span></li>
+                        <li>Kids 10 Punch Pass with Gear <span class="pass-price">$185</span></li>
+                        <li>Kids 10 Punch Bouldering Pass <span class="pass-price">$124</span></li>
+                        <li>Kids 10 Punch Bouldering Pass with Gear <span class="pass-price">$169</span></li>
+                        <li>25 Punch Pass* <span class="pass-price">$405</span></li>
+                        <li>25 Punch Pass with Gear* <span class="pass-price">$578</span></li>
+                        <li>25 Punch Bouldering Pass <span class="pass-price">$335</span></li>
+                        <li>25 Punch Boulder Pass with Gear <span class="pass-price">$475</span></li>
+                        <li>Student 25 Punch Pass* <span class="pass-price">$365</span></li>
+                        <li>Student 25 Punch Bouldering Pass <span class="pass-price">$295</span></li>
+                        <li>Student 25 Punch Bouldering Pass with Gear <span class="pass-price">$420</span></li>
+                        <li>Kids 25 Punch Pass <span class="pass-price">$300</span></li>
+                        <li>Kids 25 Punch Pass with Gear <span class="pass-price">$410</span></li>
+                        <li>Kids 25 Punch Bouldering Pass <span class="pass-price">$230</span></li>
+                        <li>Kids 25 Punch Bouldering Pass with Gear <span class="pass-price">$340</span></li>
+                    </ul>
+                </div>
+                <div class="col col-lg-4 col-md-6 col-sm-12 pass-container">
+                    <div>
+                        <h3 class="text-center">Multi-Visit Passes</h3>
+                    </div>
+                    <ul>
+                        <li>Month Pass* <span class="pass-price">$120</span></li>
+                        <li>Month Pass with Gear* <span class="pass-price">$187</span></li>
+                        <li>Student 1 Month Pass* <span class="pass-price">$99.50</span></li>
+                        <li>Student 1 Month Pass with Gear* <span class="pass-price">$160</span></li>
+                        <li>Kids 1 Month Pass <span class="pass-price">$85</span></li>
+                        <li>Kids 1 Month Pass with Gear <span class="pass-price">$125</span></li>
+                        <li>3 Month Pass* <span class="pass-price">$276</span></li>
+                        <li>Couples 3 Month Pass* <span class="pass-price">$465</span></li>
+                        <li>Student 3 Month Pass* <span class="pass-price">$230</span></li>
+                        <li>Kids 3 Month Pass <span class="pass-price">$195</span></li>
+                        <li>Family 3 Month Pass* <span class="pass-price">$525</span></li>
+                        <li>6 Month Pass* <span class="pass-price">$448</span></li>
+                        <li>Couples 6 Month Pass* <span class="pass-price">$745</span></li>
+                        <li>Student 6 Month Pass* <span class="pass-price">$375</span></li>
+                        <li>Kids 6 Month Pass <span class="pass-price">$315</span></li>
+                        <li>Family 6 Month Pass* <span class="pass-price">$850</span></li>
+                        <li>Annual Pass* <span class="pass-price">$680</span></li>
+                        <li>Couples Annual Pass* <span class="pass-price">$1025</span></li>
+                        <li>Student Annual Pass* <span class="pass-price">$565</span></li>
+                        <li>Kids Annual Pass <span class="pass-price">$475</span></li>
+                        <li>Family Annual Pass* <span class="pass-price">$1195</span></li>
+                        <li></li>
+                        <li>Gear add-on for 3 Month Passes (per person) <span class="pass-price">$75</span></li>
+                        <li>Gear add-on for 6 Month Passes (per person) <span class="pass-price">$120</span></li>
+                        <li>Gear add-on for Annual Passes (per person) <span class="pass-price">$195</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <p>Prices do not include GST.<br>
+                    * Passes require a belay check in order to manage the ropes. Passes do not
+                    include gear rental unless specified. <br>
+                    Students: anyone with a valid student ID from a school or post-secondary institution. Kids: under
+                    the
+                    age of 13.<br>
+                    All participants must have a waiver signed. Anyone under 18 years must have a waiver signed
+                    by their parent or legal guardian. <br>
+                    If you do not have prior rope management experience, check out our Climbing Adventure option
+                </p>
+                
+            </div>
+            <div class="row row-justify-left">
+                <p><a href="#" class="green-button">Purchase Passes</a></p>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <h3>Membership & Passholder Information</h2>
+            </div>
+            <div class="row">
+                <p>Interested in becoming a member? Come into Vertically Inclined to get started! <br>
+                    Check the News & Happenings page for details & updates on all things VIRG</p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="row row-justify-center promo-row">
+            <img class="promo-image" src="images/promo.png" alt="Shop Promo Image">
+        </div>
+    </section>
 </body>
 
 <footer>
-    <div>
-        <h2>Contact</h2>
-        <ul>
-            <li>8523 Argyll Road</li>
-            <li>Edmonton, Alberta</li>
-            <li>T6C 4B2</li>
-            <li>Tel: 780-496-9390</li>
-            <li>E-Mail: climbing@verticallyinclined.com</li>
-            <li>View Map ></li>
-        </ul>
+    <div class="container">
+        <div class="row row-align-start">
+            <div class="col col-lg-4">
+                <h2>Contact</h2>
+                <ul>
+                    <li>8523 Argyll Road</li>
+                    <li>Edmonton, Alberta</li>
+                    <li>T6C 4B2</li>
+                    <li>Tel: 780-496-9390</li>
+                    <li>E-Mail: climbing@verticallyinclined.com</li>
+                    <li>View Map ></li>
+                </ul>
+            </div>
+            <div class="col col-lg-4">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="#">Climbing Adventure</a></li>
+                    <li><a href="#">Indoor Climbing & Bouldering</a></li>
+                    <li><a href="#">Group Bookings for Parties & Team Events</a></li>
+                    <li><a href="#">Courses for Kids & Adults</a></li>
+                    <li><a href="#">Rates & Membership</a></li>
+                </ul>
+            </div>
+            <div class="col col-lg-2">
+                <h2>Our Site</h2>
+                <ul>
+                    <li><a href="#">Waiver</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Cart</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col col-lg-2">
+                <h2>Search</h2>
+                <div class=search>
+                    <input type="text" placeholder="Search..">
+                </div>
+            </div>
+        </div>
     </div>
     <div>
-        <h2>Explore</h2>
-        <ul>
-            <li>Climbing Adventure</li>
-            <li>Indoor Climbing & Bouldering</li>
-            <li>Group Bookings for Parties & Team Events</li>
-            <li>Courses for Kids & Adults</li>
-            <li>Rates & Membership</li>
-        </ul>
-    </div>
-    <div>
-        <h2>Our Site</h2>
-        <ul>
-            <li>Waiver</li>
-            <li>Contact Us</li>
-            <li>My Account</li>
-            <li>Store</li>
-            <li>Cart</li>
-            <li>Blog</li>
-        </ul>
-    </div>
-    <div>
-        <h2>Search</h2>
+        <p>© Copyright 2026 Vertically Inclined Rock Gym. All Rights Reserved</p>
     </div>
 </footer>
 

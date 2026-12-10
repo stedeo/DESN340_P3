@@ -17,7 +17,7 @@ body {
 
 header {
     background-color: #88B14B;
-    padding: 48px 48px;
+    padding: 24px 48px;
 }
 
 /* FOOTER */
@@ -50,8 +50,7 @@ h1 {
     font-size: 64px;
     line-height: 100%;
     font-weight: 700;
-    color: #88B14B;
-    padding: 24px 0px;
+    color: #393939;
 }
 
 h2 {
@@ -92,6 +91,7 @@ h6 {
 p {
     font-family: "Imprima", sans-serif;
     font-size: 16px;
+    line-height: 150%;
 }
 
 .logo {
@@ -136,10 +136,14 @@ p {
     height: auto;
 }
 
+.promo-row {
+    margin: 0;
+}
+
 .shop-item {
     width: 100%;
     min-height: 300px;
-    padding: 48px 48px;
+    padding: 24px 48px;
     background-color: #BEEA7C;
     border-radius: 20px;
     margin-bottom: 38px;
@@ -173,6 +177,11 @@ p {
 .cart-button:hover {
     background-color: #71933e;
 }
+.cart-button:disabled {
+    background-color: #596149;
+    cursor: not-allowed;
+}
+
 .quantity-container {
     display: flex;
     align-items: center;
@@ -190,6 +199,10 @@ p {
 .quantity-button:hover {
     background-color: #71933e;
 }
+.quantity-button:disabled {
+    background-color: #596149;
+    cursor: not-allowed;
+}
 
 .quantity-input {
     width: 50px;
@@ -198,6 +211,37 @@ p {
     text-align: center;
     border: 1px solid #596149;
     border-radius: 4px;
+}
+.quantity-input:disabled {
+    background-color: #596149;
+    cursor: not-allowed;
+}
+
+.pass-container {
+    background-color: #BEEA7C;
+    padding: 24px 24px;
+    margin: 12px 24px;
+}
+.pass-container ul {
+    list-style: none;
+    padding-left: 0px;
+}
+
+.pass-container li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #393939;
+    font-size: 14px;
+    font-family: "Imprima", sans-serif;
+    margin-bottom: 12px;
+}
+.pass-container ul {
+    color: #393939;
+}
+
+.pass-price {
+    white-space: nowrap;
 }
 
 /* NAVIGATION */
@@ -262,6 +306,10 @@ nav ul {
     font-size: 24px;
     color: #596149;
     list-style: none;
+}
+
+.search input {
+    max-width: 100%;
 }
 
 .rates-h {
