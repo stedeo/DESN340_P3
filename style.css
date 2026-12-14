@@ -32,12 +32,17 @@ footer ul {
     padding-left: 0px;
     text-decoration: none;
     color: #FFFFFF;
-    white-space: nowrap;
-    list-style: none;
+
+    footer > .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+        list-style: none;
 }
 
 footer li {
     margin-bottom: 8px;
+    white-space: wrap;
 }
 
 footer p {
@@ -131,6 +136,11 @@ p {
     paint-order: stroke fill;
 }
 
+.map-image {
+    width: 100%;
+    height: auto;
+}
+
 .promo-image {
     width: 100%;
     height: auto;
@@ -163,6 +173,7 @@ p {
     height: 200px;
     margin-left: auto;
     object-fit: cover;
+    
 }
 
 .cart-button {
@@ -266,6 +277,8 @@ nav ul {
     text-decoration: none;
 }
 
+
+
 .green-button {
     text-decoration: none;
     display: inline-block;
@@ -282,6 +295,8 @@ nav ul {
 
 .hours {
     background-color: #BEEA7C;
+    padding-bottom:12px;
+    width: 100%;
 }
 
 .hours h2 {
@@ -318,6 +333,7 @@ nav ul {
 
 .rates-list {
     padding-left: 24px;
+    width: 100%;
 }
 
 .rates-list li {
@@ -355,4 +371,176 @@ nav ul {
     color: #393939;
     text-align: center;
     padding: 24px 24px;
+}
+
+/* For Tablet Size */
+@media screen and (max-width: 768px) {
+    header {
+        padding: 16px 20px;
+    }
+
+    header .row {
+        flex-direction: column;
+    }
+
+    header .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .logo {
+        max-width: 100%;
+        height: auto;
+    }
+
+    nav {
+        padding: 16px 0;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        white-space: normal;
+        gap: 12px 20px;
+        padding-left: 0;
+    }
+
+    .nav-link {
+        font-size: 18px;
+    }
+    .shop-image {
+        margin: 12px auto;
+    }
+}
+
+/* ============================================
+   SMARTPHONE   480 and below
+   Written after the tablet block, so it wins.
+   ============================================ */
+
+@media screen and (max-width: 480px) {
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .row > .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 22px;
+    }
+
+    h5 {
+        font-size: 20px;
+    }
+
+    h6 {
+        font-size: 18px;
+    }
+
+    .green-button {
+        font-size: 20px;
+        padding: 12px 16px;
+        white-space: normal;
+    }
+
+    .list-container {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .hours-list {
+        margin: 0 4px;
+        padding: 0 4px;
+    }
+
+    .hours-list li {
+        font-size: 16px;
+    }
+
+    .rates-list {
+        padding-left: 4px;
+    }
+
+    .rates-list li {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .hero {
+        min-height: 320px;
+        margin-top: 24px;
+    }
+
+    .hero-img {
+        height: 320px;
+    }
+
+    .hero-text {
+        left: 16px;
+        font-size: 44px;
+        -webkit-text-stroke-width: 2px;
+    }
+
+    .shop-item {
+        padding: 16px;
+    }
+
+    .shop-image {
+        max-width: 100%;
+    }
+
+    .quantity-container {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .quantity-button {
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+
+    .cart-button {
+        font-size: 18px;
+    }
+
+    .rates-list li {
+        font-size: 16px;
+    }
+
+    .quote-body {
+        font-size: 18px;
+        padding: 24px 16px 0;
+    }
+
+    .quote-author {
+        font-size: 18px;
+    }
+
+    footer p {
+        margin: 12px;
+        padding: 12px;
+    }
+
+    footer h2,
+    footer a,
+    footer ul,
+    footer li {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
 }
