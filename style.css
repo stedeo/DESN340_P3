@@ -33,11 +33,12 @@ footer ul {
     text-decoration: none;
     color: #FFFFFF;
 
-    footer > .row {
+    footer>.row {
         margin-left: 0;
         margin-right: 0;
     }
-        list-style: none;
+
+    list-style: none;
 }
 
 footer li {
@@ -173,7 +174,7 @@ p {
     height: 200px;
     margin-left: auto;
     object-fit: cover;
-    
+
 }
 
 .cart-button {
@@ -185,9 +186,11 @@ p {
     padding: 12px 12px;
     color: #FFFFFF;
 }
+
 .cart-button:hover {
     background-color: #71933e;
 }
+
 .cart-button:disabled {
     background-color: #596149;
     cursor: not-allowed;
@@ -198,6 +201,7 @@ p {
     align-items: center;
     gap: 12px;
 }
+
 .quantity-button {
     text-decoration: none;
     display: inline-block;
@@ -207,9 +211,11 @@ p {
     padding: 12px 24px;
     color: #596149;
 }
+
 .quantity-button:hover {
     background-color: #71933e;
 }
+
 .quantity-button:disabled {
     background-color: #596149;
     cursor: not-allowed;
@@ -223,6 +229,7 @@ p {
     border: 1px solid #596149;
     border-radius: 4px;
 }
+
 .quantity-input:disabled {
     background-color: #596149;
     cursor: not-allowed;
@@ -233,6 +240,7 @@ p {
     padding: 24px 24px;
     margin: 12px 24px;
 }
+
 .pass-container ul {
     list-style: none;
     padding-left: 0px;
@@ -247,6 +255,7 @@ p {
     font-family: "Imprima", sans-serif;
     margin-bottom: 12px;
 }
+
 .pass-container ul {
     color: #393939;
 }
@@ -262,12 +271,12 @@ nav {
 
 nav li {
     list-style: none;
+    gap: 24px;
 }
 
-/* this is targeting the list items in navigation*/
 nav ul {
     display: flex;
-    white-space: nowrap;
+    white-space: wrap;
 }
 
 .nav-link {
@@ -277,6 +286,20 @@ nav ul {
     text-decoration: none;
 }
 
+.hamburger {
+    display: none;
+    width: 32px;
+    height: 24px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hamburger-bar {
+    width: 100%;
+    height: 4px;
+    background-color: #ffffff;
+    border-radius: 2px;
+}
 
 
 .green-button {
@@ -295,7 +318,7 @@ nav ul {
 
 .hours {
     background-color: #BEEA7C;
-    padding-bottom:12px;
+    padding-bottom: 12px;
     width: 100%;
 }
 
@@ -394,37 +417,27 @@ nav ul {
     }
 
     nav {
-        padding: 16px 0;
+        display: none;
     }
 
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        white-space: normal;
-        gap: 12px 20px;
-        padding-left: 0;
+    .hamburger {
+        display: flex;
     }
 
-    .nav-link {
-        font-size: 18px;
-    }
+
     .shop-image {
         margin: 12px auto;
     }
 }
 
-/* ============================================
-   SMARTPHONE   480 and below
-   Written after the tablet block, so it wins.
-   ============================================ */
-
+/* For Smartphone Size */
 @media screen and (max-width: 480px) {
     .row {
         margin-left: 0;
         margin-right: 0;
     }
 
-    .row > .col {
+    .row>.col {
         flex: 0 0 100%;
         max-width: 100%;
     }
@@ -542,5 +555,12 @@ nav ul {
     footer li {
         white-space: normal;
         overflow-wrap: anywhere;
+    }
+
+    nav {
+        display: none;
+    }
+    .hamburger {
+        display: flex;
     }
 }
